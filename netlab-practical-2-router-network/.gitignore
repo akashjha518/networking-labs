@@ -1,0 +1,4 @@
+# NetLab / Packet Tracer temporary files
+*.tmp
+*.bak
+.DS_Store
